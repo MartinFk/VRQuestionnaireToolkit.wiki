@@ -1,4 +1,3 @@
-## Questiontypes
 
 The VRQuestionnaireToolkit currently supports six different question types.
 
