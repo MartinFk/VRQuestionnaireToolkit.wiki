@@ -6,4 +6,4 @@
 
 # Examples
 - [.json](http://martinfeick.com/wp-content/uploads/2020/07/jsonSamples.zip)
-- [video](http://martinfeick.com/wp-content/uploads/2020/08/VRquestionnaireToolkit.mp4)
+- [Demo](http://martinfeick.com/wp-content/uploads/2020/08/VRquestionnaireToolkit.mp4)
