@@ -4,7 +4,7 @@
 ***
 
 
-# Welcome to the VRQuestionnaireToolkit wiki!
+# Welcome to the VRQuestionnaireToolkit Wiki!
 Here you find more information about the VRQuestionnaireToolkit's and its documentation. Please use the sidebar to navigate through the Wiki.
 
 ## Issues
