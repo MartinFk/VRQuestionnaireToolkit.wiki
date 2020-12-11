@@ -6,5 +6,5 @@
 
 ### --> Examples 💡
 - 🔖[.json](http://martinfeick.com/wp-content/uploads/2020/07/jsonSamples.zip)
-- 🌈 [Custom questions](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/Questiontypes)
+- 🌈 [Custom questions](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎥 [Demo](http://martinfeick.com/wp-content/uploads/2020/08/VRquestionnaireToolkit.mp4)
