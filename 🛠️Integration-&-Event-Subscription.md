@@ -1,12 +1,14 @@
 
 
-1. Import SteamVR and Vive Input Utility assets (if you haven't already)
+### 1. Import SteamVR and Vive Input Utility assets (if you haven't already)
 
-2. Drag VivePointers Prefab into your scene
+
+### 2. Drag VivePointers Prefab into your scene
 
 ![VivePointer](http://martinfeick.com/wp-content/uploads/2020/07/VivePointer.gif)
 
-3. Drag VRQuestionnaireToolkit Prefab into your scene
+
+### 3. Drag VRQuestionnaireToolkit Prefab into your scene
 
 ![VivePointer](http://martinfeick.com/wp-content/uploads/2020/07/VRQuestionnairePrefab.gif)
 
@@ -31,7 +33,7 @@ dis-/enable the questionnaires on demand by accessing the questionnairelist usin
  ```
 
 
-Subscribe to questionnaire events (sends an event after pressing the "Submit" button)
+## Subscribe to questionnaire events (sends an event after pressing the "Submit" button)
  ```
     private ExportToCSV _exportToCsvScript;
     private GameObject _exportToCsv;
