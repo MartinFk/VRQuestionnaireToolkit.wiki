@@ -1,0 +1,20 @@
+1. Configure experimental metadata (participant number etc,).
+
+![Config](http://martinfeick.com/wp-content/uploads/2020/07/Config.gif)
+
+2. Copy-paste json path to include your custom questionnaire.
+
+![IncludeJson](http://martinfeick.com/wp-content/uploads/2020/07/ImportQuestionnaire.gif)
+
+3. Set output path, filename, delimiter and type.
+
+Outputfile naming convention:
+```
+_path = _folderPath + "questionnaireID_" + _questionnaireID + "_participantID_" + _studySetup.ParticipantId + "_condition_" + _studySetup.Condition + "_" + FileName + "." + _fileType;
+```
+
+![SetFolder](http://martinfeick.com/wp-content/uploads/2020/07/SetFolder.gif)
+
+4. World-anchor questionnaire in 3D environment
+
+![World-anchoring](http://martinfeick.com/wp-content/uploads/2020/07/SetWorldAnchor.gif)
