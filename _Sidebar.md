@@ -1,4 +1,4 @@
-## [VRToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki)
+## [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki)
 - [Manual](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/Manual)
 - [Integration/Events](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/Integration-&-Event-Subscription)
 - [Questiontypes](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/Questiontypes)
