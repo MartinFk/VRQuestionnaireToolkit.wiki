@@ -2,7 +2,7 @@
 - 📖[Manual](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%96-Manual)
 - 🛠️[Integration/Events](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%9B%A0%EF%B8%8FIntegration-&-Event-Subscription)
 - 📙[Questiontypes](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
-- 🎨[Hierarchy](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%8E%A8-Hierarchy)
+- 🎨[Architecture](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%8E%A8-Hierarchy)
 
 ***
 
