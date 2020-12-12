@@ -4,7 +4,10 @@
 - 📙[Questiontypes](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎨[Hierarchy](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%8E%A8-Hierarchy)
 
-### --> Examples 💡
+***
+
+
+## --> Examples 💡
 - 🔖[.json](http://martinfeick.com/wp-content/uploads/2020/07/jsonSamples.zip)
 - 🌈 [Customize questions](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎥 [Demo](http://martinfeick.com/wp-content/uploads/2020/08/VRquestionnaireToolkit.mp4)
