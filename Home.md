@@ -8,4 +8,4 @@
 Here you find more information about the VRQuestionnaireToolkit and its full documentation. Please use the sidebar to navigate through the Wiki.
 
 ## Issues
-If you face any problems while using the toolkit, please open an issue here - https://github.com/MartinFk/VRQuestionnaire/issues or contact us under martin.feick@dfki.de.
+If you face any problems while using the toolkit, please open an issue here - https://github.com/MartinFk/VRQuestionnaire/issues or contact us under martin.feick@dfki.de 📫.
