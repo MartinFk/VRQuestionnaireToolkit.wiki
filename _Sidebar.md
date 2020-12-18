@@ -11,3 +11,9 @@
 - 🔖[.json](http://martinfeick.com/wp-content/uploads/2020/07/jsonSamples.zip)
 - 🌈 [Customize questions](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎥 [Demo](http://martinfeick.com/wp-content/uploads/2020/08/VRquestionnaireToolkit.mp4)
+
+
+***
+
+## --> Issues ❓
+- [Known issues](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%E2%9D%93Known-Issues)
