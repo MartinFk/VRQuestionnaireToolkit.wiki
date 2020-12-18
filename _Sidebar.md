@@ -3,6 +3,7 @@
 - 🛠️[Integration/Events](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%9B%A0%EF%B8%8FIntegration-&-Event-Subscription)
 - 📙[Questiontypes](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎨[Architecture](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%8E%A8-Architecture)
+- 🧮[Dependencies & References](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%A7%AEDependencies-&-References)
 
 ***
 
