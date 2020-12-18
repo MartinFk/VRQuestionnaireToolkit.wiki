@@ -4,6 +4,7 @@
 - 📙[Questiontypes](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎨[Architecture](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%8E%A8-Architecture)
 - 🧮[Dependencies & References](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%A7%AEDependencies-&-References)
+- 🔈[Tactile & Sound Feedback](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%94%88Tactile-&-Sound-Feedback)
 
 ***
 
