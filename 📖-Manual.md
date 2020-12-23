@@ -21,3 +21,16 @@ _path = _folderPath + "questionnaireID_" + _questionnaireID + "_participantID_" 
 ### 4. World-anchor questionnaire in 3D environment
 
 ![World-anchoring](http://martinfeick.com/wp-content/uploads/2020/07/SetWorldAnchor.gif)
+
+
+### 5. Re-sizing questionnaire panel 
+
+![Re-sizing](http://martinfeick.com/wp-content/uploads/2020/12/configurationMode.gif)
+
+This mode allows you to adjust the questionnaire panel's size while being inside the virtual environment.
+
+1. Select **configuration mode** 
+2. Run scene
+3. Use **'+'** and **'-'** keys on your keyboard to re-size questionnaire AND **arrow keys up/down** for moving it (press 0 to reset it)
+4. Values are automatically stored and loaded when starting the experiment 
+5. Uncheck **configuration mode** and the keyboard shortcuts are disabled 
