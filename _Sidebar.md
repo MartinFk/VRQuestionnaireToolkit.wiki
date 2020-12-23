@@ -10,7 +10,7 @@
 
 
 ## --> Examples 💡
-- 🔖[.json](http://martinfeick.com/wp-content/uploads/2020/07/jsonSamples.zip)
+- 🔖[.json](http://martinfeick.com/wp-content/uploads/2020/12/questionsV1.1.zip)
 - 🌈 [Customize questions](https://github.com/MartinFk/VRQuestionnaireToolkit/wiki/%F0%9F%93%99-Questiontypes)
 - 🎥 [Demo](http://martinfeick.com/wp-content/uploads/2020/08/VRquestionnaireToolkit.mp4)
 
