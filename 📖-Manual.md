@@ -30,5 +30,4 @@ This mode allows you to adjust the questionnaire panel's size while being inside
 4. Values are automatically stored and loaded when starting the experiment 
 5. Uncheck **configuration mode** and the keyboard shortcuts are disabled 
 
-
 ![World-anchoring](http://martinfeick.com/wp-content/uploads/2020/07/SetWorldAnchor.gif)
