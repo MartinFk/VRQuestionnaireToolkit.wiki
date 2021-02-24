@@ -30,4 +30,7 @@ This mode allows you to adjust the questionnaire panel's size while being inside
 4. Values are automatically stored and loaded when starting the experiment 
 5. Uncheck **configuration mode** and the keyboard shortcuts are disabled 
 
+
+When running the scene in configuration mode you can also change the position of the panel.
+
 ![World-anchoring](http://martinfeick.com/wp-content/uploads/2020/07/SetWorldAnchor.gif)
